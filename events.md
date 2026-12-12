@@ -15,7 +15,7 @@ salo and Casa Androna present
 Yuri Umemoto, Felicity J Lord, Jazz Lambaux Xmas Band  
 Collerette presents  
  
-**DECEMBER 16, 2026** | Brussels, Belgium @ [Paramour](https://www.google.com/maps/dir/?api=1&destination=Aarlenstraat+104%2C+1040+Brussel%2C+Brussel%2C+Belgi%C3%AB) / [Felicity J. Lord, Jazz Lambaux and Yuri Umemoto in Brussels](https://fienta.com/felicity-j-lord-jazz-lambaux-and-yuri-umemoto-in-brussels)  
+**DECEMBER 16, 2026** | Brussels, Belgium @ [JAM Sonor](https://jamsonor.eu/) / [Felicity J. Lord, Jazz Lambaux and Yuri Umemoto in Brussels](https://fienta.com/felicity-j-lord-jazz-lambaux-and-yuri-umemoto-in-brussels)  
 Yuri Umemoto, Felicity J Lord, Jazz Lambaux  
 Toverberg Collective, [Isengard Guilde](https://www.instagram.com/isengard_guilde/?hl=en) and Lise present  
 
