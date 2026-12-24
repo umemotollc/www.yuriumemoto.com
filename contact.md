@@ -10,3 +10,8 @@ Intellectual Property Management & Publishing
 UMEMOTO LLC  
 Hijiri Umemoto (he/him)  
 email: desk@umemoto.org  
+
+General Management:  
+KAJIMOTO (Tokyo Office)  
+email: inquiry@kajimotomusic.com  
+[website](https://www.kajimotomusic.com/eng/)  
