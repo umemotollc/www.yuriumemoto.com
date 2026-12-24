@@ -11,7 +11,7 @@ UMEMOTO LLC
 Hijiri Umemoto (he/him)  
 email: desk@umemoto.org  
 
-General Management:  
+General Management  
 KAJIMOTO (Tokyo Office)  
 email: inquiry@kajimotomusic.com  
-[website](https://www.kajimotomusic.com/eng/)  
+[kajimotomusic.com](https://www.kajimotomusic.com/eng/)  
